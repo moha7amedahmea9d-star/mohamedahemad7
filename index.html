@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NOIRÉ — An Extraordinary Table. A cinematic luxury restaurant experience shaped by fire, craft, and an intimate evening of dining."
+    />
+    <meta property="og:title" content="NOIRÉ — An Extraordinary Table" />
+    <meta
+      property="og:description"
+      content="A cinematic, immersive restaurant experience built for one extraordinary evening."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" />
+    <title>NOIRÉ — An Extraordinary Table</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0f'/%3E%3Cpath d='M18 13h28v6H34v32h-4V19H18z' fill='%23efe5d2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor-label">View</span>
+    </div>
+
+    <div class="noise" aria-hidden="true"></div>
+
+    <div class="preloader" aria-live="polite">
+      <div class="preloader-inner">
+        <p class="eyebrow">NOIRÉ</p>
+        <h1>AN EXTRAORDINARY TABLE</h1>
+        <div class="loader-line" aria-hidden="true">
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <header class="floating-nav" aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Site sections">
+        <a href="#experience">The Experience</a>
+        <a href="#menu">The Menu</a>
+        <a href="#chef">The Chef</a>
+        <a href="#house">The House</a>
+        <a href="#cellar">The Cellar</a>
+        <a href="#reservation">Reservation</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero" aria-label="Introduction to NOIRÉ">
+        <video
+          class="hero-video desktop-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=80"
+        >
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-chef-working-on-a-meal-3235-large.mp4" type="video/mp4" />
+        </video>
+        <video
+          class="hero-video mobile-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+        >
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-restaurant-tables-and-chairs-5328-large.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content wrap">
+          <div class="hero-kicker">Dining, quietly unforgettable.</div>
+          <h1>
+            <span>NOIRÉ</span>
+            <small>AN EXTRAORDINARY TABLE</small>
+          </h1>
+          <div class="hero-actions">
+            <a href="#reservation" class="btn btn-primary">Enter the Experience</a>
+            <button type="button" class="sound-toggle" aria-label="Toggle ambient sound">
+              Sound On
+            </button>
+          </div>
+          <div class="scroll-indicator">Scroll to Discover</div>
+        </div>
+      </section>
+
+      <section id="experience" class="story section-wrap">
+        <div class="wrap">
+          <div class="section-label">The experience</div>
+          <h2 class="display reveal-line">
+            AN EVENING<br />
+            DESIGNED<br />
+            AROUND THE TABLE.
+          </h2>
+          <div class="story-grid">
+            <div class="story-copy reveal-up">
+              <p>
+                At NOIRÉ, the room does not perform. It listens. Candlelight gathers in the corners,
+                the table holds its own rhythm, and the evening unfolds in a sequence of subtle, precise
+                gestures.
+              </p>
+              <p>
+                We shape the night around fire, origin, and memory — with a menu that feels personal,
+                a service rhythm that is unhurried, and an atmosphere that lingers long after the last glass.
+              </p>
+            </div>
+            <figure class="story-photo reveal-image">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+                alt="Elegant restaurant tables lit in warm evening light"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="philosophy section-wrap">
+        <div class="wrap">
+          <div class="section-label">The philosophy</div>
+          <div class="philosophy-header reveal-up">
+            <h3>Every ingredient is a beginning.</h3>
+          </div>
+
+          <div class="philosophy-list" aria-label="Restaurant philosophy concepts">
+            <article class="philosophy-item is-active reveal-up">
+              <span>01</span>
+              <div>
+                <h4>TIME</h4>
+                <p>We move with the slow conviction of a well-made thing.</p>
+              </div>
+            </article>
+            <article class="philosophy-item reveal-up">
+              <span>02</span>
+              <div>
+                <h4>FIRE</h4>
+                <p>Heat draws flavor forward and tells the room when to breathe.</p>
+              </div>
+            </article>
+            <article class="philosophy-item reveal-up">
+              <span>03</span>
+              <div>
+                <h4>ORIGIN</h4>
+                <p>Each plate carries a place, a season, and a hand.</p>
+              </div>
+            </article>
+            <article class="philosophy-item reveal-up">
+              <span>04</span>
+              <div>
+                <h4>CRAFT</h4>
+                <p>Precision appears effortless because it is deeply resolved.</p>
+              </div>
+            </article>
+            <article class="philosophy-item reveal-up">
+              <span>05</span>
+              <div>
+                <h4>MEMORY</h4>
+                <p>The table is remembered in the shape of its light.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="menu section-wrap">
+        <div class="wrap">
+          <div class="menu-header">
+            <div>
+              <div class="section-label">Signature menu</div>
+              <h2 class="display reveal-line">A tasting of the evening.</h2>
+            </div>
+            <div class="category-switcher" aria-label="Select menu category">
+              <button class="category-btn is-active" type="button" data-category="land">Land</button>
+              <button class="category-btn" type="button" data-category="sea">Sea</button>
+              <button class="category-btn" type="button" data-category="garden">Garden</button>
+              <button class="category-btn" type="button" data-category="fire">Fire</button>
+              <button class="category-btn" type="button" data-category="dessert">Dessert</button>
+            </div>
+          </div>
+
+          <div class="menu-stage">
+            <div class="menu-visual reveal-image">
+              <img id="dish-image" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Signature dish" loading="lazy" />
+            </div>
+
+            <div class="menu-details reveal-up">
+              <div class="dish-meta">
+                <p id="dish-category">Land</p>
+                <span id="dish-price">$38</span>
+              </div>
+              <h3 id="dish-name">Charred Duck Breast</h3>
+              <div class="dish-info-row">
+                <div>
+                  <label>Origin</label>
+                  <p id="dish-origin">Bourgogne</p>
+                </div>
+                <div>
+                  <label>Ingredients</label>
+                  <p id="dish-ingredients">Pomegranate, celeriac, juniper</p>
+                </div>
+              </div>
+              <div class="dish-note">
+                <label>Chef's note</label>
+                <p id="dish-note">A dish built with smoke, acid, and restraint.</p>
+              </div>
+              <div class="menu-actions">
+                <button type="button" class="btn btn-secondary detail-trigger">View details</button>
+                <button type="button" class="menu-next">Next Plate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="dish-detail" aria-label="Dish detail panel" aria-hidden="true">
+        <div class="detail-backdrop" data-close="detail"></div>
+        <div class="detail-panel">
+          <button class="detail-close" type="button" aria-label="Close dish details">Close</button>
+          <div class="detail-visual">
+            <img id="detail-image" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Selected dish detail" loading="lazy" />
+          </div>
+          <div class="detail-copy">
+            <p class="detail-kicker" id="detail-category">Land</p>
+            <h3 id="detail-name">Charred Duck Breast</h3>
+            <div class="detail-grid">
+              <div>
+                <label>Origin</label>
+                <p id="detail-origin">Bourgogne</p>
+              </div>
+              <div>
+                <label>Preparation</label>
+                <p id="detail-prep">Seared over oak embers</p>
+              </div>
+              <div>
+                <label>Ingredients</label>
+                <p id="detail-ingredients">Pomegranate, celeriac, juniper</p>
+              </div>
+              <div>
+                <label>Price</label>
+                <p id="detail-price">$38</p>
+              </div>
+            </div>
+            <p class="detail-note" id="detail-note">A dish built with smoke, acid, and restraint.</p>
+          </div>
+        </div>
+      </aside>
+
+      <section id="chef" class="chef section-wrap">
+        <div class="wrap chef-layout">
+          <div class="chef-visual reveal-image">
+            <img
+              src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80"
+              alt="Chef standing in the kitchen"
+              loading="lazy"
+            />
+          </div>
+          <div class="chef-copy reveal-up">
+            <div class="section-label">The chef</div>
+            <h2 class="display">THE HAND<br />BEHIND<br />THE EXPERIENCE.</h2>
+            <div class="chef-meta">
+              <p class="chef-name">Mara Delange</p>
+              <p class="chef-philosophy">Every course begins with what the land offers and what the room can hold.</p>
+            </div>
+            <div class="chef-stats">
+              <div>
+                <span>18</span>
+                <p>Years in kitchens that prize restraint.</p>
+              </div>
+              <div>
+                <span>6</span>
+                <p>Signature techniques shaped by fire and smoke.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="house" class="house section-wrap">
+        <div class="wrap">
+          <div class="house-top reveal-up">
+            <div class="section-label">The house</div>
+            <h2 class="display">A room built for a single, memorable night.</h2>
+          </div>
+
+          <div class="house-grid">
+            <figure class="house-main reveal-image">
+              <img
+                src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=80"
+                alt="Interior of an elegant dining room"
+                loading="lazy"
+              />
+              <figcaption>Paris • 7 Rue des Vignes</figcaption>
+            </figure>
+            <div class="house-side">
+              <figure class="house-small reveal-image">
+                <img
+                  src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+                  alt="Warm lighting in a luxury dining room"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="house-details reveal-up">
+                <div>
+                  <label>Opening hours</label>
+                  <p>Tue — Sun<br />18:30 — 01:00</p>
+                </div>
+                <div>
+                  <label>Atmosphere</label>
+                  <p>Warm, intimate, and quietly luminous.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cellar" class="cellar section-wrap">
+        <div class="wrap">
+          <div class="section-label">The cellar</div>
+          <div class="cellar-head reveal-up">
+            <h2 class="display">A story in the bottle.</h2>
+          </div>
+
+          <div class="cellar-scroll" aria-label="Wine selections">
+            <article class="wine-item is-active reveal-up">
+              <div class="wine-context">
+                <p class="wine-number">01</p>
+                <div>
+                  <h3>Château de Lune</h3>
+                  <p>Saint-Émilion • 2015</p>
+                </div>
+              </div>
+              <div class="wine-copy">
+                <p class="wine-profile">Blackcurrant, cedar, mineral finish.</p>
+                <p>Structured and patient, with a velvet finish and quiet persistence.</p>
+              </div>
+            </article>
+            <article class="wine-item reveal-up">
+              <div class="wine-context">
+                <p class="wine-number">02</p>
+                <div>
+                  <h3>Clos aux Mûres</h3>
+                  <p>Roussillon • 2018</p>
+                </div>
+              </div>
+              <div class="wine-copy">
+                <p class="wine-profile">Wild berry, stone fruit, spice.</p>
+                <p>Bright, warm, and generous enough to linger well beyond dessert.</p>
+              </div>
+            </article>
+            <article class="wine-item reveal-up">
+              <div class="wine-context">
+                <p class="wine-number">03</p>
+                <div>
+                  <h3>Maison Serein</h3>
+                  <p>Champagne • NV</p>
+                </div>
+              </div>
+              <div class="wine-copy">
+                <p class="wine-profile">White flower, brioche, citrus peel.</p>
+                <p>Fine, effervescent, and precise — a clean beginning to the room.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="signature-sequence section-wrap">
+        <div class="sequence-wrap">
+          <div class="sequence-panel is-visible reveal-image">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80" alt="First signature dish" loading="lazy" />
+            <div class="sequence-copy">
+              <p class="sequence-no">Dish 01</p>
+              <h3>Seared scallop, smoked butter, sea herb.</h3>
+              <p>Its first notes arrive soft as a tide, then settle with a trace of smoke.</p>
+            </div>
+          </div>
+          <div class="sequence-panel reveal-image">
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1200&q=80" alt="Second signature dish" loading="lazy" />
+            <div class="sequence-copy">
+              <p class="sequence-no">Dish 02</p>
+              <h3>Wood-fired aubergine, saffron, lime blossom.</h3>
+              <p>Earthy and luminous — a dish that moves with quiet confidence.</p>
+            </div>
+          </div>
+          <div class="sequence-panel reveal-image">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" alt="Third signature dish" loading="lazy" />
+            <div class="sequence-copy">
+              <p class="sequence-no">Dish 03</p>
+              <h3>Burnt orange tart, tarragon cream, candied peel.</h3>
+              <p>A final note of brightness and warmth, carried in a single elegant gesture.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="evening section-wrap">
+        <div class="wrap">
+          <div class="section-label">The evening</div>
+          <h2 class="display reveal-line">A night unfolds in six chapters.</h2>
+          <div class="timeline">
+            <div class="timeline-item reveal-up">
+              <span>01</span>
+              <div>
+                <h3>Arrival</h3>
+                <p>The room meets you in low light, with a quiet kind of welcome.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-up">
+              <span>02</span>
+              <div>
+                <h3>Aperitif</h3>
+                <p>A pause, a glass, and the first warm gesture of the night.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-up">
+              <span>03</span>
+              <div>
+                <h3>The table</h3>
+                <p>Set with intention. The evening begins to take shape.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-up">
+              <span>04</span>
+              <div>
+                <h3>The kitchen</h3>
+                <p>Flame, brass, and choreography — all carefully timed.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-up">
+              <span>05</span>
+              <div>
+                <h3>Dessert</h3>
+                <p>A softer rhythm, a richer glow, and a final note of warmth.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal-up">
+              <span>06</span>
+              <div>
+                <h3>The last glass</h3>
+                <p>Then the room rests, and the memory remains.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservation" class="reservation section-wrap">
+        <div class="wrap reservation-box reveal-up">
+          <div class="reservation-copy">
+            <div class="section-label">Reservation</div>
+            <h2 class="display">YOUR TABLE AWAITS.</h2>
+            <p>Request your evening with us and we will prepare the room around your arrival.</p>
+          </div>
+
+          <form class="booking-form" aria-label="Reservation form">
+            <div class="field-group">
+              <label for="date">Date</label>
+              <input id="date" name="date" type="date" />
+            </div>
+            <div class="field-group">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>2 Guests</option>
+                <option>4 Guests</option>
+                <option>6 Guests</option>
+                <option>8 Guests</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="time">Time</label>
+              <select id="time" name="time">
+                <option>19:30</option>
+                <option>20:00</option>
+                <option>20:30</option>
+                <option>21:00</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="table">Table</label>
+              <select id="table" name="table">
+                <option>Chef's Counter</option>
+                <option>Window</option>
+                <option>Private Salon</option>
+                <option>Terrace</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Reserve the Evening</button>
+          </form>
+
+          <div class="reservation-confirmation" aria-live="polite">
+            YOUR EVENING HAS BEEN RESERVED.
+          </div>
+        </div>
+      </section>
+
+      <section class="location section-wrap">
+        <div class="wrap location-grid">
+          <div class="location-copy reveal-up">
+            <div class="section-label">Contact</div>
+            <h2 class="display">Find the room where the evening begins.</h2>
+          </div>
+          <div class="location-details reveal-up">
+            <div>
+              <label>Address</label>
+              <p>7 Rue des Vignes<br />Paris 75006</p>
+            </div>
+            <div>
+              <label>Hours</label>
+              <p>Tuesday — Sunday<br />18:30 — 01:00</p>
+            </div>
+            <div>
+              <label>Phone</label>
+              <p>+33 1 42 00 24 08</p>
+            </div>
+            <div>
+              <label>Email</label>
+              <p>hello@noire-restaurant.com</p>
+            </div>
+          </div>
+          <div class="map-placeholder reveal-image" aria-label="Map placeholder">
+            <span>Paris</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <p>NOIRÉ</p>
+          <span>AN EXTRAORDINARY TABLE</span>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+          <a href="mailto:hello@noire-restaurant.com">Email</a>
+          <a href="#reservation">Reservation</a>
+        </nav>
+        <div class="footer-meta">© 2026 NOIRÉ</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
